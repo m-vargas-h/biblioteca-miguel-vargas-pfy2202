@@ -93,6 +93,18 @@ const handlersGraphql = [
         return HttpResponse.json({ data: { usuario: usuarioConPrestamos(usuario) } })
     }),
 
+    // Consulta: ObtenerPrestamosActivos { prestamosActivos { ... libro { isbn } usuario { ... } } }
+    // Préstamos sin devolver de todos los libros: el catálogo los usa para mostrar quién tiene cada copia
+    graphql.query('ObtenerPrestamosActivos', async () => {
+        await delay(RETRASO)
+        const activos = prestamos.filter(p => !p.devuelto).map(p => ({
+            ...prestamoGraphql(p),
+            libro: { __typename: 'Libro', isbn: p.isbn },
+            usuario: usuarioGraphql(usuarios.find(u => u.id === p.usuarioId)),
+        }))
+        return HttpResponse.json({ data: { prestamosActivos: activos } })
+    }),
+
     // Consulta: ObtenerPrestamosLibro($isbn: ID!) { prestamosActivos(isbn: $isbn) { ... usuario { ... } } }
     graphql.query('ObtenerPrestamosLibro', async ({ variables }) => {
         await delay(RETRASO)

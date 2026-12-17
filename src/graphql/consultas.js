@@ -52,3 +52,15 @@ export const OBTENER_PRESTAMOS_LIBRO = gql`
         }
     }
 `
+
+// Préstamos sin devolver de todos los libros, con el usuario que tiene cada copia
+export const OBTENER_PRESTAMOS_ACTIVOS = gql`
+    ${CAMPOS_PRESTAMO}
+    query ObtenerPrestamosActivos {
+        prestamosActivos {
+            ...CamposPrestamo
+            libro { isbn }
+            usuario { id nombre correo }
+        }
+    }
+`

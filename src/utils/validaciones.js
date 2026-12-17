@@ -31,9 +31,21 @@ export const esPrestamo = (prestamo) =>
     && esTexto(prestamo.fechaDevolucion)
     && typeof prestamo.devuelto === 'boolean'
 
+// Datos resumidos de un libro o de un usuario dentro de un préstamo
+const esLibroResumen = (libro) => Boolean(libro) && esTexto(libro.isbn)
+const esUsuarioResumen = (usuario) => Boolean(usuario) && esTexto(usuario.id) && esTexto(usuario.nombre)
+
+// Préstamo con el libro pedido (consultas de usuarios)
+export const esPrestamoConLibro = (prestamo) =>
+    esPrestamo(prestamo) && esLibroResumen(prestamo.libro) && esTexto(prestamo.libro.titulo)
+
+// Préstamo con el usuario que tiene la copia (consultas de préstamos activos)
+export const esPrestamoConUsuario = (prestamo) => esPrestamo(prestamo) && esUsuarioResumen(prestamo.usuario)
+
+// Préstamo activo del catálogo: además del usuario trae el ISBN del libro
+export const esPrestamoActivo = (prestamo) => esPrestamoConUsuario(prestamo) && esLibroResumen(prestamo.libro)
+
 // Usuario de la API GraphQL con sus préstamos
 export const esUsuario = (usuario) =>
-    Boolean(usuario)
-    && esTexto(usuario.id)
-    && esTexto(usuario.nombre)
-    && esListaDe(esPrestamo)(usuario.prestamos)
+    esUsuarioResumen(usuario)
+    && esListaDe(esPrestamoConLibro)(usuario.prestamos)

@@ -1,10 +1,14 @@
 import { Link } from 'react-router'
+import { useDispatch } from 'react-redux'
+import { TODOS } from '../../constants/biblioteca'
 import { useGeneros } from '../../hooks/useGeneros'
+import { seleccionarGenero } from '../../store/filtrosSlice'
 import { pluralizar } from '../../utils/formato'
 import Boton from '../Boton'
 import MensajeError from '../MensajeError'
 
 function Home() {
+    const dispatch = useDispatch()
     const { datos: generos, cargando, error, recargar } = useGeneros()
 
     return (
@@ -16,7 +20,7 @@ function Home() {
                     o disponibles, y qué libros tiene en préstamo cada usuario.
                 </p>
                 <div className="flex flex-wrap justify-center gap-3">
-                    <Boton to="/libros">Ver libros</Boton>
+                    <Boton to="/libros" onClick={() => dispatch(seleccionarGenero(TODOS))}>Ver libros</Boton>
                     <Boton variante="secundario" to="/usuarios">Ver usuarios</Boton>
                 </div>
             </section>
@@ -39,7 +43,8 @@ function Home() {
                         {generos.map(genero => (
                             <li key={genero.id}>
                                 <Link
-                                    to={`/libros?genero=${encodeURIComponent(genero.id)}`}
+                                    to="/libros"
+                                    onClick={() => dispatch(seleccionarGenero(genero.id))}
                                     className="block rounded-full border border-marca-300 bg-white px-4 py-2 text-sm font-medium text-marca-800 hover:bg-marca-50"
                                 >
                                     {genero.nombre} ({pluralizar(genero.totalLibros, 'libro', 'libros')})

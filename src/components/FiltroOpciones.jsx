@@ -1,4 +1,4 @@
-// Grupo de botones para elegir una opción (por ejemplo, una categoría)
+// Grupo de botones para elegir una opción; cada opción es { valor, texto }
 function FiltroOpciones({ etiqueta, opciones, seleccionada, onSeleccionar }) {
     const clases = (activa) =>
         'rounded-full border px-4 py-1.5 text-sm font-medium transition-colors ' +
@@ -8,15 +8,15 @@ function FiltroOpciones({ etiqueta, opciones, seleccionada, onSeleccionar }) {
 
     return (
         <div role="group" aria-label={etiqueta} className="flex flex-wrap gap-2">
-            {opciones.map(opcion => (
+            {opciones.map(({ valor, texto }) => (
                 <button
-                    key={opcion}
+                    key={valor}
                     type="button"
-                    aria-pressed={opcion === seleccionada}
-                    className={clases(opcion === seleccionada)}
-                    onClick={() => onSeleccionar(opcion)}
+                    aria-pressed={valor === seleccionada}
+                    className={clases(valor === seleccionada)}
+                    onClick={() => onSeleccionar(valor)}
                 >
-                    {opcion}
+                    {texto}
                 </button>
             ))}
         </div>
