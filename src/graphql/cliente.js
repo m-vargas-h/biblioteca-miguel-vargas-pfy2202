@@ -8,9 +8,12 @@ export const fetchConTiempoLimite = (uri, opciones = {}) => {
     return fetch(uri, { ...opciones, signal })
 }
 
+// Caché de Apollo: los libros se identifican por su ISBN (no tienen campo "id").
+// Es una función para que las pruebas puedan crear una caché vacía con la misma configuración.
+export const crearCache = () => new InMemoryCache({ typePolicies: { Libro: { keyFields: ['isbn'] } } })
+
 // El cliente Apollo envía las consultas GraphQL a /graphql, donde las responde el mock MSW
 export const clienteApollo = new ApolloClient({
     link: new HttpLink({ uri: URL_GRAPHQL, fetch: fetchConTiempoLimite }),
-    // Los libros se identifican por su ISBN (no tienen campo "id")
-    cache: new InMemoryCache({ typePolicies: { Libro: { keyFields: ['isbn'] } } }),
+    cache: crearCache(),
 })
