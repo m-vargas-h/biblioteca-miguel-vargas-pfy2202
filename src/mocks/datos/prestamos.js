@@ -1,0 +1,28 @@
+// Préstamos: fechaDevolucion es la fecha comprometida; "devuelto" indica si la copia ya volvió a la biblioteca.
+// Las copias prestadas de un libro son sus préstamos con devuelto: false.
+export const prestamos = [
+    { id: 'p001', usuarioId: 'u01', isbn: '978-956-12-0001-2', fechaPrestamo: '2026-12-02', fechaDevolucion: '2026-12-16', devuelto: false },
+    { id: 'p002', usuarioId: 'u01', isbn: '978-956-12-0013-5', fechaPrestamo: '2026-12-05', fechaDevolucion: '2026-12-19', devuelto: false },
+    { id: 'p003', usuarioId: 'u01', isbn: '978-956-12-0021-0', fechaPrestamo: '2026-11-04', fechaDevolucion: '2026-11-18', devuelto: true },
+    { id: 'p004', usuarioId: 'u02', isbn: '978-956-12-0001-2', fechaPrestamo: '2026-12-07', fechaDevolucion: '2026-12-21', devuelto: false },
+    { id: 'p005', usuarioId: 'u02', isbn: '978-956-12-0022-7', fechaPrestamo: '2026-12-01', fechaDevolucion: '2026-12-15', devuelto: false },
+    { id: 'p006', usuarioId: 'u02', isbn: '978-956-12-0025-8', fechaPrestamo: '2026-11-10', fechaDevolucion: '2026-11-24', devuelto: true },
+    { id: 'p007', usuarioId: 'u03', isbn: '978-956-12-0003-6', fechaPrestamo: '2026-12-03', fechaDevolucion: '2026-12-17', devuelto: false },
+    { id: 'p008', usuarioId: 'u03', isbn: '978-956-12-0003-6', fechaPrestamo: '2026-11-01', fechaDevolucion: '2026-11-15', devuelto: true },
+    { id: 'p009', usuarioId: 'u03', isbn: '978-956-12-0034-0', fechaPrestamo: '2026-12-09', fechaDevolucion: '2026-12-23', devuelto: false },
+    { id: 'p010', usuarioId: 'u04', isbn: '978-956-12-0004-3', fechaPrestamo: '2026-11-25', fechaDevolucion: '2026-12-09', devuelto: false },
+    { id: 'p011', usuarioId: 'u04', isbn: '978-956-12-0028-9', fechaPrestamo: '2026-12-10', fechaDevolucion: '2026-12-24', devuelto: false },
+    { id: 'p012', usuarioId: 'u05', isbn: '978-956-12-0026-5', fechaPrestamo: '2026-12-04', fechaDevolucion: '2026-12-18', devuelto: false },
+    { id: 'p013', usuarioId: 'u05', isbn: '978-956-12-0016-6', fechaPrestamo: '2026-12-11', fechaDevolucion: '2026-12-25', devuelto: false },
+    { id: 'p014', usuarioId: 'u05', isbn: '978-956-12-0035-7', fechaPrestamo: '2026-11-12', fechaDevolucion: '2026-11-26', devuelto: true },
+    { id: 'p015', usuarioId: 'u06', isbn: '978-956-12-0033-3', fechaPrestamo: '2026-12-06', fechaDevolucion: '2026-12-20', devuelto: false },
+    { id: 'p016', usuarioId: 'u06', isbn: '978-956-12-0003-6', fechaPrestamo: '2026-12-08', fechaDevolucion: '2026-12-22', devuelto: false },
+    { id: 'p017', usuarioId: 'u07', isbn: '978-956-12-0038-8', fechaPrestamo: '2026-12-12', fechaDevolucion: '2026-12-26', devuelto: false },
+    { id: 'p018', usuarioId: 'u07', isbn: '978-956-12-0012-8', fechaPrestamo: '2026-12-01', fechaDevolucion: '2026-12-15', devuelto: false },
+    { id: 'p019', usuarioId: 'u07', isbn: '978-956-12-0017-3', fechaPrestamo: '2026-11-15', fechaDevolucion: '2026-11-29', devuelto: true },
+    { id: 'p020', usuarioId: 'u08', isbn: '978-956-12-0013-5', fechaPrestamo: '2026-12-10', fechaDevolucion: '2026-12-24', devuelto: false },
+    { id: 'p021', usuarioId: 'u08', isbn: '978-956-12-0025-8', fechaPrestamo: '2026-12-13', fechaDevolucion: '2026-12-27', devuelto: false },
+    { id: 'p022', usuarioId: 'u09', isbn: '978-956-12-0001-2', fechaPrestamo: '2026-12-14', fechaDevolucion: '2026-12-28', devuelto: false },
+    { id: 'p023', usuarioId: 'u09', isbn: '978-956-12-0037-1', fechaPrestamo: '2026-11-20', fechaDevolucion: '2026-12-04', devuelto: true },
+    { id: 'p024', usuarioId: 'u10', isbn: '978-956-12-0023-4', fechaPrestamo: '2026-12-09', fechaDevolucion: '2026-12-23', devuelto: false },
+]

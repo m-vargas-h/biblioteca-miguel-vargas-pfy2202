@@ -1,0 +1,46 @@
+// Catálogo de libros: "copias" es el total de ejemplares que tiene la biblioteca
+export const libros = [
+    // Novela
+    { isbn: '978-956-12-0001-2', titulo: 'Cien años de soledad', autor: 'Gabriel García Márquez', genero: 'novela', anio: 1967, copias: 4 },
+    { isbn: '978-956-12-0002-9', titulo: 'La casa de los espíritus', autor: 'Isabel Allende', genero: 'novela', anio: 1982, copias: 3 },
+    { isbn: '978-956-12-0003-6', titulo: 'Rayuela', autor: 'Julio Cortázar', genero: 'novela', anio: 1963, copias: 2 },
+    { isbn: '978-956-12-0004-3', titulo: 'Pedro Páramo', autor: 'Juan Rulfo', genero: 'novela', anio: 1955, copias: 2 },
+    { isbn: '978-956-12-0005-0', titulo: 'Don Quijote de la Mancha', autor: 'Miguel de Cervantes', genero: 'novela', anio: 1605, copias: 3 },
+    { isbn: '978-956-12-0006-7', titulo: 'Ficciones', autor: 'Jorge Luis Borges', genero: 'novela', anio: 1944, copias: 2 },
+    { isbn: '978-956-12-0007-4', titulo: 'La ciudad y los perros', autor: 'Mario Vargas Llosa', genero: 'novela', anio: 1963, copias: 2 },
+    { isbn: '978-956-12-0008-1', titulo: 'Orgullo y prejuicio', autor: 'Jane Austen', genero: 'novela', anio: 1813, copias: 3 },
+    { isbn: '978-956-12-0009-8', titulo: 'Crimen y castigo', autor: 'Fiódor Dostoievski', genero: 'novela', anio: 1866, copias: 2 },
+    { isbn: '978-956-12-0010-4', titulo: 'El amor en los tiempos del cólera', autor: 'Gabriel García Márquez', genero: 'novela', anio: 1985, copias: 3 },
+    { isbn: '978-956-12-0011-1', titulo: 'Mujercitas', autor: 'Louisa May Alcott', genero: 'novela', anio: 1868, copias: 2 },
+    { isbn: '978-956-12-0012-8', titulo: 'Hijo de ladrón', autor: 'Manuel Rojas', genero: 'novela', anio: 1951, copias: 2 },
+    // Fantasía
+    { isbn: '978-956-12-0013-5', titulo: 'El Hobbit', autor: 'J. R. R. Tolkien', genero: 'fantasia', anio: 1937, copias: 4 },
+    { isbn: '978-956-12-0014-2', titulo: 'La comunidad del anillo', autor: 'J. R. R. Tolkien', genero: 'fantasia', anio: 1954, copias: 3 },
+    { isbn: '978-956-12-0015-9', titulo: 'Un mago de Terramar', autor: 'Ursula K. Le Guin', genero: 'fantasia', anio: 1968, copias: 2 },
+    { isbn: '978-956-12-0016-6', titulo: 'La historia interminable', autor: 'Michael Ende', genero: 'fantasia', anio: 1979, copias: 3 },
+    { isbn: '978-956-12-0017-3', titulo: 'El nombre del viento', autor: 'Patrick Rothfuss', genero: 'fantasia', anio: 2007, copias: 3 },
+    { isbn: '978-956-12-0018-0', titulo: 'Las crónicas de Narnia', autor: 'C. S. Lewis', genero: 'fantasia', anio: 1950, copias: 2 },
+    { isbn: '978-956-12-0019-7', titulo: 'Alicia en el país de las maravillas', autor: 'Lewis Carroll', genero: 'fantasia', anio: 1865, copias: 2 },
+    { isbn: '978-956-12-0020-3', titulo: 'El último deseo', autor: 'Andrzej Sapkowski', genero: 'fantasia', anio: 1993, copias: 2 },
+    // Ciencia ficción
+    { isbn: '978-956-12-0021-0', titulo: 'Fahrenheit 451', autor: 'Ray Bradbury', genero: 'ciencia-ficcion', anio: 1953, copias: 3 },
+    { isbn: '978-956-12-0022-7', titulo: 'Dune', autor: 'Frank Herbert', genero: 'ciencia-ficcion', anio: 1965, copias: 3 },
+    { isbn: '978-956-12-0023-4', titulo: 'Fundación', autor: 'Isaac Asimov', genero: 'ciencia-ficcion', anio: 1951, copias: 2 },
+    { isbn: '978-956-12-0024-1', titulo: 'Un mundo feliz', autor: 'Aldous Huxley', genero: 'ciencia-ficcion', anio: 1932, copias: 2 },
+    { isbn: '978-956-12-0025-8', titulo: '1984', autor: 'George Orwell', genero: 'ciencia-ficcion', anio: 1949, copias: 4 },
+    { isbn: '978-956-12-0026-5', titulo: 'La mano izquierda de la oscuridad', autor: 'Ursula K. Le Guin', genero: 'ciencia-ficcion', anio: 1969, copias: 1 },
+    { isbn: '978-956-12-0027-2', titulo: 'Crónicas marcianas', autor: 'Ray Bradbury', genero: 'ciencia-ficcion', anio: 1950, copias: 2 },
+    // Misterio
+    { isbn: '978-956-12-0028-9', titulo: 'Asesinato en el Orient Express', autor: 'Agatha Christie', genero: 'misterio', anio: 1934, copias: 3 },
+    { isbn: '978-956-12-0029-6', titulo: 'El sabueso de los Baskerville', autor: 'Arthur Conan Doyle', genero: 'misterio', anio: 1902, copias: 2 },
+    { isbn: '978-956-12-0030-2', titulo: 'El nombre de la rosa', autor: 'Umberto Eco', genero: 'misterio', anio: 1980, copias: 2 },
+    { isbn: '978-956-12-0031-9', titulo: 'Y no quedó ninguno', autor: 'Agatha Christie', genero: 'misterio', anio: 1939, copias: 2 },
+    { isbn: '978-956-12-0032-6', titulo: 'La sombra del viento', autor: 'Carlos Ruiz Zafón', genero: 'misterio', anio: 2001, copias: 3 },
+    { isbn: '978-956-12-0033-3', titulo: 'El halcón maltés', autor: 'Dashiell Hammett', genero: 'misterio', anio: 1930, copias: 1 },
+    // Infantil
+    { isbn: '978-956-12-0034-0', titulo: 'El principito', autor: 'Antoine de Saint-Exupéry', genero: 'infantil', anio: 1943, copias: 4 },
+    { isbn: '978-956-12-0035-7', titulo: 'Papelucho', autor: 'Marcela Paz', genero: 'infantil', anio: 1947, copias: 3 },
+    { isbn: '978-956-12-0036-4', titulo: 'Charlie y la fábrica de chocolate', autor: 'Roald Dahl', genero: 'infantil', anio: 1964, copias: 2 },
+    { isbn: '978-956-12-0037-1', titulo: 'Matilda', autor: 'Roald Dahl', genero: 'infantil', anio: 1988, copias: 2 },
+    { isbn: '978-956-12-0038-8', titulo: 'Donde viven los monstruos', autor: 'Maurice Sendak', genero: 'infantil', anio: 1963, copias: 1 },
+]
