@@ -28,3 +28,7 @@ dist-ssr
 # Cypress
 cypress/videos
 cypress/screenshots
+
+# Cobertura de las pruebas E2E (nyc)
+.nyc_output
+coverage-e2e
