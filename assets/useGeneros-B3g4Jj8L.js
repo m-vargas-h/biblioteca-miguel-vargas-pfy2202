@@ -1,0 +1,1 @@
+import{f as e,l as t}from"./jsx-runtime-CxDyQoZb.js";import{L as n,R as r,c as i,l as a}from"./index-Y0VcsYWR.js";var o=e(t(),1);function s(){let e=n(),{datos:t,estado:s,error:c}=r(a);(0,o.useEffect)(()=>{e(i())},[e]);let l=(0,o.useCallback)(()=>e(i()),[e]);return{datos:t,cargando:s===`inicial`||s===`cargando`,error:c,recargar:l}}export{s as t};
